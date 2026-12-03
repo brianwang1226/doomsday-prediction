@@ -16,7 +16,8 @@ import { join } from "node:path";
 // Concrete object: the Moon, the tides, the dog. Countable absurdity:
 // two items kept (the tides and the dog). Two beats: breakup / settlement
 // terms. Kicker: "the Moon kept the tides and the dog" (8 words), ends
-// on the twist, never explains. Length target 50-65% of the 200 gate.
+// on the twist, never explains. Length: 107 chars, 53.5% of the 200
+// gate (target 50-65%).
 const MAX_CHARS = 200;
 
 const ENTRY =
